@@ -1,6 +1,6 @@
 <img src="profile.svg" alt="talha berke — koyu ve yıldızlı karşılama başlığı" width="100%" />
 
-Manisa Celal Bayar Üniversitesi'nde Veri Bilimi ve Analitiği okuyorum. Burada iki masa var: birinde şifreli yazılım ve veri, diğerinde defter, şiir ve uzun felsefe sohbetleri.
+Manisa Celal Bayar Üniversitesi'nde Veri Bilimi ve Analitiği okuyorum. 
 
 ## Üstünde çalıştığım şey
 
@@ -8,7 +8,7 @@ Manisa Celal Bayar Üniversitesi'nde Veri Bilimi ve Analitiği okuyorum. Burada 
 
 ## Yazı
 
-Yayına hazırladığım bir şiir kitabı var: şiirler ve kısa yazılardan oluşuyor. Kapağı siyah ve yıldızlı; bu sayfanın gece hissi oradan geldi. Moru (`#9b7bff`) ayrıca seviyorum, o yüzden burada da duruyor. Adını şimdilik açık yazmıyorum.
+Yayına hazırladığım bir şiir kitabı var: şiirler ve kısa yazılardan oluşuyor. Kapağı siyah ve yıldızlı; bu sayfanın gece hissi oradan geldi. O yüzden burada da duruyor. Adını şimdilik açık yazmıyorum.
 
 ## Masanın köşesi
 
