@@ -1,4 +1,4 @@
-<img src="profile.svg" alt="talha berke — koyu ve yıldızlı karşılama başlığı" width="100%" />
+<img src="profile.svg" alt="Talha Berke — koyu ve yıldızlı karşılama başlığı" width="100%" />
 
 Manisa Celal Bayar Üniversitesi'nde Veri Bilimi ve Analitiği okuyorum. 
 
